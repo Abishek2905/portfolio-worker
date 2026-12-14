@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Test and coverage artifacts
+.coverage
+coverage/
+htmlcov/
+
+# Git metadata
+.git/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Docker-specific files
+.dockerignore
